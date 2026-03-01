@@ -1,0 +1,14 @@
+<Shipments>
+  <Shipment>
+    <OrderID>1001</OrderID>
+    <Client>Amazon</Client>
+    <City>Lyon</City>
+    <Weight>12.5</Weight>
+  </Shipment>
+  <Shipment>
+    <OrderID>1002</OrderID>
+    <Client>DHL</Client>
+    <City>Paris</City>
+    <Weight>8.2</Weight>
+  </Shipment>
+</Shipments>
