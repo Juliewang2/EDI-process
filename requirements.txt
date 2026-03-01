@@ -1,9 +1,9 @@
 # Framework Web : utilisé pour construire l'interface API REST
-Flask==3.0.2
+Flask==3.1.3
 
 # Tests unitaires : indispensable pour l'automatisation des tests (exigence du poste)
 pytest==8.0.0
 
 # Client HTTP : pour simuler l'envoi de fichiers et tester les endpoints API
-requests==2.31.0
+requests==2.32.4
 
